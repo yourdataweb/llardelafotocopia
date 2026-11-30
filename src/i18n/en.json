@@ -1,0 +1,213 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "meta": {
+    "title": "Llar de la fotocòpia · Copies, printing and binding in Vilanova",
+    "description": "Print shop on Carrer de la Unió, 90, Vilanova i la Geltrú. Photocopies, colour printing, plans, binding and laminating, done while you wait.",
+    "ogAlt": "Llar de la fotocòpia, print shop in Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Print shop · Vilanova i la Geltrú"
+  },
+  "nav": {
+    "s1": "The shop",
+    "s2": "What we print",
+    "s3": "How it works",
+    "s4": "Finishing",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Unió, 90 · Vilanova i la Geltrú",
+    "title": "What you need printed, today",
+    "subtitle": "Photocopies, colour printing, plans and binding. Bring the file or the paper and leave with the job done, without waiting for a delivery.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Photocopies and colour printing",
+    "fact2": "Plans, binding and laminating",
+    "fact3": "Jobs done while you wait",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the print shop, with copiers and the service counter",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A neighbourhood print shop that gets the day done",
+    "lead": "Llar de la fotocòpia is a print shop on Carrer de la Unió, just off the centre. It works for residents, students, offices and building sites.",
+    "body1": "The work is the ordinary kind, which is exactly why it has to come out right: a document due tomorrow, a plan that has to reach the site, a coursework file that needs binding. It is done at the counter, with the person who needs it standing there.",
+    "body2": "Customers value the speed and the service: arriving with a USB stick and leaving with the copies, or asking for a finish they did not know existed and that saves them a second trip.",
+    "fact1Label": "Done while you wait",
+    "fact1Value": "Copies and printing",
+    "fact2Label": "For people and businesses",
+    "fact2Value": "Students and offices",
+    "fact3Label": "In central Vilanova",
+    "fact3Value": "Carrer de la Unió",
+    "fact4Label": "Finishing on site",
+    "fact4Value": "Binding and laminating"
+  },
+  "features": {
+    "eyebrow": "What we print",
+    "title": "From a single sheet to a bound report",
+    "lead": "These are the jobs we are asked for most. If yours is not here, ask: it can almost always be done.",
+    "items": {
+      "copies": {
+        "title": "Photocopies",
+        "text": "Black and white or colour, on the paper you choose, at the size and weight the job needs."
+      },
+      "plans": {
+        "title": "Plans and large formats",
+        "text": "Plans and posters printed large, for a site, a shop or a presentation."
+      },
+      "binding": {
+        "title": "Binding",
+        "text": "Spiral, comb and stapled: coursework, reports and documents that have to last."
+      },
+      "laminate": {
+        "title": "Laminating",
+        "text": "Cards, passes and sheets that must survive water, hands and time."
+      },
+      "digital": {
+        "title": "Files and scanning",
+        "text": "Turning paper into PDF or scanning documents to send, at whatever resolution is needed."
+      },
+      "paper": {
+        "title": "Stationery",
+        "text": "Paper, envelopes, folders and basics to finish what you came in for."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How it works",
+    "title": "Bring it, print it, take it away",
+    "lead": "Nothing to book: you come in, tell us what you need and we prepare it at the counter.",
+    "note": "If the file is not coming out right, we look at it together before spending paper: faster than redoing it at home.",
+    "items": {
+      "send": {
+        "title": "Bring the file",
+        "text": "USB stick, email or the document on paper: any format is a starting point."
+      },
+      "check": {
+        "title": "We check the job",
+        "text": "Size, margins and colour checked before printing, so the result is what you expected."
+      },
+      "print": {
+        "title": "We print",
+        "text": "Paper, weight and finish chosen for the use: a report and a poster are not the same job."
+      },
+      "finish": {
+        "title": "We finish it",
+        "text": "Bound, laminated or trimmed as needed, at the same counter."
+      },
+      "pickup": {
+        "title": "You take it away",
+        "text": "Most jobs are ready the same day. For a large run we tell you when to come back."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Finishing and paper",
+    "title": "The detail that makes paper last",
+    "text": "The difference between a document that holds up and one that falls apart is the finish. We work with several paper weights and with the finishes used every day in offices, schools and on site.",
+    "note": "If you are not sure which paper or finish suits you, say what it is for and we will suggest the right one.",
+    "chip1": "Paper 80–250 gsm",
+    "chip2": "Spiral and comb",
+    "chip3": "Laminating",
+    "chip4": "Cutting and folding"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "fast": {
+        "text": "Excellent service for printing and copying, whether you send it by email, bring a USB stick or come in person. The staff are kind and make the visit a good experience.",
+        "author": "Lluís Bertran",
+        "meta": "3 years ago",
+        "stars": 5
+      },
+      "help": {
+        "text": "The owner speaks English, which is really helpful.",
+        "author": "Jam Jahanzeb Khan Behan",
+        "meta": "7 years ago",
+        "stars": 4
+      },
+      "always": {
+        "text": "A professional company, with a friendly, decisive and fast approach when you are working against the clock.",
+        "author": "Oliver Watson Rythm",
+        "meta": "5 months ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by the counter or call",
+    "lead": "For a simple job, coming in is fastest. If you want to be sure we are open or ask about a finish, call first.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Print shop and copying in central Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "We built it for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "That is €10 a month, all included.",
+    "features": [
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
+    "termsLabel": "Terms",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
