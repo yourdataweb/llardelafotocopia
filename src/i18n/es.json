@@ -1,213 +1,214 @@
 {
-  "lang": "es",
-  "locale": "es_ES",
-  "ogLocale": "es_ES",
-  "pathPrefix": "../",
-  "countryName": "España",
-  "meta": {
-    "title": "Llar de la fotocòpia · Copias, impresiones y encuadernación en Vilanova",
-    "description": "Copistería en la calle de la Unió, 90, Vilanova i la Geltrú. Fotocopias, impresiones en color, planos, encuadernación y plastificado, al momento.",
-    "ogAlt": "Llar de la fotocòpia, copistería en Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Copistería · Vilanova i la Geltrú"
-  },
-  "nav": {
-    "s1": "La copistería",
-    "s2": "Qué hacemos",
-    "s3": "Cómo funciona",
-    "s4": "Acabados",
-    "s5": "Opiniones",
-    "contact": "Contacto",
-    "skip": "Ve al contenido principal",
-    "label": "Navegación principal"
-  },
-  "hero": {
-    "eyebrow": "Calle de la Unió, 90 · Vilanova i la Geltrú",
-    "title": "Lo que necesitas impreso, hoy",
-    "subtitle": "Fotocopias, impresiones en color, planos y encuadernaciones. Traes el archivo o el papel y sales con el trabajo hecho, sin esperar un envío.",
-    "ctaPrimary": "Llamar a la copistería",
-    "ctaSecondary": "Cómo llegar",
-    "fact1": "Fotocopias e impresión en color",
-    "fact2": "Planos, encuadernación y plastificado",
-    "fact3": "Trabajos hechos al momento",
-    "viewOnGoogle": "Ver la ficha en Google",
-    "photoAlt": "Interior de la copistería, con fotocopiadoras y el mostrador de atención",
-    "photoCredit": "Foto"
-  },
-  "about": {
-    "eyebrow": "La copistería",
-    "title": "Una copistería de barrio que resuelve el día",
-    "lead": "Llar de la fotocòpia es una copistería en la calle de la Unió, junto al centro. Trabaja para particulares, estudiantes, despachos y obras.",
-    "body1": "El trabajo es el de siempre y por eso tiene que salir bien: un documento que hay que entregar mañana, un plano que va a la obra, un trabajo de clase que hay que encuadernar. Aquí se hace en el mostrador, con la persona que lo necesita delante.",
-    "body2": "Los clientes valoran la rapidez y el trato: llegar con un pendrive y salir con los ejemplares, o pedir un acabado que no sabían que existía y que les ahorra una segunda visita.",
-    "fact1Label": "Trabajos al momento",
-    "fact1Value": "Copias e impresiones",
-    "fact2Label": "Para particulares y empresas",
-    "fact2Value": "Estudiantes y despachos",
-    "fact3Label": "En el centro de Vilanova",
-    "fact3Value": "Calle de la Unió",
-    "fact4Label": "Acabados en el local",
-    "fact4Value": "Encuadernar y plastificar"
-  },
-  "features": {
-    "eyebrow": "Qué hacemos",
-    "title": "Del folio suelto al trabajo encuadernado",
-    "lead": "Estos son los trabajos que más nos piden. Si el tuyo no está, pregúntalo: casi siempre se puede hacer.",
-    "items": {
-      "copies": {
-        "title": "Fotocopias",
-        "text": "Blanco y negro y color, en el papel que elijas, con la medida y el gramaje que pide el trabajo."
-      },
-      "plans": {
-        "title": "Planos y tamaños grandes",
-        "text": "Impresión de planos y carteles en formato grande, para obra, tienda o presentación."
-      },
-      "binding": {
-        "title": "Encuadernación",
-        "text": "Espiral, canutillo y grapado: trabajos de clase, memorias y documentos que deben durar."
-      },
-      "laminate": {
-        "title": "Plastificado",
-        "text": "Tarjetas, carnés y hojas que tienen que aguantar agua, manos y el paso del tiempo."
-      },
-      "digital": {
-        "title": "Archivos y digitalización",
-        "text": "Pasar papel a PDF o escanear documentos para enviarlos, con la resolución que haga falta."
-      },
-      "paper": {
-        "title": "Papelería",
-        "text": "Papel, sobres, carpetas y material básico para completar lo que has venido a hacer."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "Cómo funciona",
-    "title": "Traer, imprimir, llevártelo",
-    "lead": "No hay que reservar nada: vienes, decimos qué necesitas y lo preparamos en el mostrador.",
-    "note": "Si el archivo no acaba de salir bien, lo miramos juntos antes de gastar papel: es más rápido que rehacerlo en casa.",
-    "items": {
-      "send": {
-        "title": "Trae el archivo",
-        "text": "Pendrive, correo o el documento en papel: cualquier formato sirve como punto de partida."
-      },
-      "check": {
-        "title": "Miramos el trabajo",
-        "text": "Comprobamos medidas, márgenes y color antes de imprimir, para que el resultado sea el que esperabas."
-      },
-      "print": {
-        "title": "Imprimimos",
-        "text": "Papel, gramaje y acabado elegidos según el uso: no es lo mismo un trabajo que un cartel."
-      },
-      "finish": {
-        "title": "Acabamos",
-        "text": "Encuadernamos, plastificamos o cortamos según haga falta, en el mismo mostrador."
-      },
-      "pickup": {
-        "title": "Te lo llevas",
-        "text": "La mayoría de trabajos salen el mismo día. Si es un volumen grande, te decimos cuándo pasar."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Acabados y papeles",
-    "title": "El detalle que hace que el papel dure",
-    "text": "La diferencia entre un documento que aguanta y uno que se desmonta solo es el acabado. Trabajamos con papel de varios gramajes y con los acabados que se usan cada día en oficina, escuela y obra.",
-    "note": "Si no sabes qué papel o qué acabado te conviene, explica para qué es y te proponemos el más adecuado.",
-    "chip1": "Papel 80–250 g",
-    "chip2": "Espiral y canutillo",
-    "chip3": "Plastificado",
-    "chip4": "Corte y plegado"
-  },
-  "reviews": {
-    "eyebrow": "Opiniones",
-    "title": "Lo que dicen los clientes",
-    "lead": "Opiniones publicadas en la ficha de Google de la copistería, reproducidas tal como las escribieron.",
-    "starsLabel": "{n} de 5 estrellas",
-    "reviewsWord": "opiniones",
-    "onGoogle": "en Google",
-    "readAll": "Leer todas las opiniones",
-    "items": {
-      "fast": {
-        "text": "Servicio excelente para imprimir y hacer copias, tanto si lo envías por correo como con pendrive o en persona. El personal es muy amable y hace que la experiencia sea buena.",
-        "author": "Lluís Bertran",
-        "meta": "Hace 3 años",
-        "stars": 5
-      },
-      "help": {
-        "text": "El propietario habla inglés, lo que ayuda mucho.",
-        "author": "Jam Jahanzeb Khan Behan",
-        "meta": "Hace 7 años",
-        "stars": 4
-      },
-      "always": {
-        "text": "Un servicio profesional, con un trato amable, decidido y rápido cuando trabajas contra reloj.",
-        "author": "Oliver Watson Rythm",
-        "meta": "Hace 5 meses",
-        "stars": 5
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacto",
-    "title": "Pasa por el mostrador o llama",
-    "lead": "Si es un trabajo sencillo, lo más rápido es venir. Si quieres asegurarte de que estamos o preguntar por un acabado, llama antes.",
-    "addressLabel": "Dirección",
-    "phoneNote": "Llamada directa a la copistería.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Ficha en Google",
-    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-    "mapLoad": "Cargar el mapa",
-    "mapTitle": "Mapa con la ubicación de la copistería",
-    "ctaCall": "Llamar a la copistería",
-    "ctaDirections": "Indicaciones",
-    "whatsappCta": "Escribir por WhatsApp"
-  },
-  "footer": {
-    "tagline": "Copistería e impresión en el centro de Vilanova i la Geltrú.",
-    "navTitle": "Secciones",
-    "contactTitle": "Contacto",
-    "legalTitle": "Información",
-    "siteLink": "Ficha en Google",
-    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
-  },
-  "cookies": {
-    "policy": "Cookies",
-    "accept": "Aceptar",
-    "reject": "Solo esenciales",
-    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
-  },
-  "a11y": {
-    "langSwitch": "Cambio de idioma",
-    "menuToggle": "Abre el menú"
-  },
-  "offer": {
-    "kicker": "La hemos hecho para tu negocio",
-    "title": "Solo tienes que decidir si la quieres.",
-    "lead": "",
-    "priceWasLabel": "Hacerla desde cero",
-    "priceWas": "800 – 1.800 € + mantenimiento",
-    "priceNowLabel": "Con nosotros",
-    "priceNow": "120 €",
-    "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
-    "features": [
-      "Tres idiomas: catalán, castellano e inglés",
-      "Preparada para Google y para los asistentes de IA",
-      "Tus opiniones reales de Google, ya incluidas",
-      "Hecha para el móvil, la tableta y el ordenador"
-    ],
-    "until": "En línea hasta el",
-    "days": "Quedan {n} días",
-    "cta": "Me la quedo",
-    "ctaPhone": "Llama y quédate con ella",
-    "ctaMail": "Escríbenos y quédate con ella",
-    "contact": "Habla con alguien del equipo",
-    "call": "Llámanos",
-    "close": "Cerrar",
-    "pill": "¿Qué pasa con esta web?",
-    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
-    "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "es",
+ "locale": "es_ES",
+ "ogLocale": "es_ES",
+ "pathPrefix": "../",
+ "countryName": "España",
+ "meta": {
+  "title": "Llar de la fotocòpia · Copias, impresiones y encuadernación en Vilanova",
+  "description": "Copistería en la calle de la Unió, 90, Vilanova i la Geltrú. Fotocopias, impresiones en color, planos, encuadernación y plastificado, al momento.",
+  "ogAlt": "Llar de la fotocòpia, copistería en Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Copistería · Vilanova i la Geltrú"
+ },
+ "nav": {
+  "s1": "La copistería",
+  "s2": "Qué hacemos",
+  "s3": "Cómo funciona",
+  "s4": "Acabados",
+  "s5": "Opiniones",
+  "contact": "Contacto",
+  "skip": "Ve al contenido principal",
+  "label": "Navegación principal"
+ },
+ "hero": {
+  "eyebrow": "Calle de la Unió, 90 · Vilanova i la Geltrú",
+  "title": "Lo que necesitas impreso, hoy",
+  "subtitle": "Fotocopias, impresiones en color, planos y encuadernaciones. Traes el archivo o el papel y sales con el trabajo hecho, sin esperar un envío.",
+  "ctaPrimary": "Llamar a la copistería",
+  "ctaSecondary": "Cómo llegar",
+  "fact1": "Fotocopias e impresión en color",
+  "fact2": "Planos, encuadernación y plastificado",
+  "fact3": "Trabajos hechos al momento",
+  "viewOnGoogle": "Ver la ficha en Google",
+  "photoAlt": "Interior de la copistería, con fotocopiadoras y el mostrador de atención",
+  "photoCredit": "Foto"
+ },
+ "about": {
+  "eyebrow": "La copistería",
+  "title": "Una copistería de barrio que resuelve el día",
+  "lead": "Llar de la fotocòpia es una copistería en la calle de la Unió, junto al centro. Trabaja para particulares, estudiantes, despachos y obras.",
+  "body1": "El trabajo es el de siempre y por eso tiene que salir bien: un documento que hay que entregar mañana, un plano que va a la obra, un trabajo de clase que hay que encuadernar. Aquí se hace en el mostrador, con la persona que lo necesita delante.",
+  "body2": "Los clientes valoran la rapidez y el trato: llegar con un pendrive y salir con los ejemplares, o pedir un acabado que no sabían que existía y que les ahorra una segunda visita.",
+  "fact1Label": "Trabajos al momento",
+  "fact1Value": "Copias e impresiones",
+  "fact2Label": "Para particulares y empresas",
+  "fact2Value": "Estudiantes y despachos",
+  "fact3Label": "En el centro de Vilanova",
+  "fact3Value": "Calle de la Unió",
+  "fact4Label": "Acabados en el local",
+  "fact4Value": "Encuadernar y plastificar"
+ },
+ "features": {
+  "eyebrow": "Qué hacemos",
+  "title": "Del folio suelto al trabajo encuadernado",
+  "lead": "Estos son los trabajos que más nos piden. Si el tuyo no está, pregúntalo: casi siempre se puede hacer.",
+  "items": {
+   "copies": {
+    "title": "Fotocopias",
+    "text": "Blanco y negro y color, en el papel que elijas, con la medida y el gramaje que pide el trabajo."
+   },
+   "plans": {
+    "title": "Planos y tamaños grandes",
+    "text": "Impresión de planos y carteles en formato grande, para obra, tienda o presentación."
+   },
+   "binding": {
+    "title": "Encuadernación",
+    "text": "Espiral, canutillo y grapado: trabajos de clase, memorias y documentos que deben durar."
+   },
+   "laminate": {
+    "title": "Plastificado",
+    "text": "Tarjetas, carnés y hojas que tienen que aguantar agua, manos y el paso del tiempo."
+   },
+   "digital": {
+    "title": "Archivos y digitalización",
+    "text": "Pasar papel a PDF o escanear documentos para enviarlos, con la resolución que haga falta."
+   },
+   "paper": {
+    "title": "Papelería",
+    "text": "Papel, sobres, carpetas y material básico para completar lo que has venido a hacer."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "Cómo funciona",
+  "title": "Traer, imprimir, llevártelo",
+  "lead": "No hay que reservar nada: vienes, decimos qué necesitas y lo preparamos en el mostrador.",
+  "note": "Si el archivo no acaba de salir bien, lo miramos juntos antes de gastar papel: es más rápido que rehacerlo en casa.",
+  "items": {
+   "send": {
+    "title": "Trae el archivo",
+    "text": "Pendrive, correo o el documento en papel: cualquier formato sirve como punto de partida."
+   },
+   "check": {
+    "title": "Miramos el trabajo",
+    "text": "Comprobamos medidas, márgenes y color antes de imprimir, para que el resultado sea el que esperabas."
+   },
+   "print": {
+    "title": "Imprimimos",
+    "text": "Papel, gramaje y acabado elegidos según el uso: no es lo mismo un trabajo que un cartel."
+   },
+   "finish": {
+    "title": "Acabamos",
+    "text": "Encuadernamos, plastificamos o cortamos según haga falta, en el mismo mostrador."
+   },
+   "pickup": {
+    "title": "Te lo llevas",
+    "text": "La mayoría de trabajos salen el mismo día. Si es un volumen grande, te decimos cuándo pasar."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Acabados y papeles",
+  "title": "El detalle que hace que el papel dure",
+  "text": "La diferencia entre un documento que aguanta y uno que se desmonta solo es el acabado. Trabajamos con papel de varios gramajes y con los acabados que se usan cada día en oficina, escuela y obra.",
+  "note": "Si no sabes qué papel o qué acabado te conviene, explica para qué es y te proponemos el más adecuado.",
+  "chip1": "Papel 80–250 g",
+  "chip2": "Espiral y canutillo",
+  "chip3": "Plastificado",
+  "chip4": "Corte y plegado"
+ },
+ "reviews": {
+  "eyebrow": "Opiniones",
+  "title": "Lo que dicen los clientes",
+  "lead": "Opiniones publicadas en la ficha de Google de la copistería, reproducidas tal como las escribieron.",
+  "starsLabel": "{n} de 5 estrellas",
+  "reviewsWord": "opiniones",
+  "onGoogle": "en Google",
+  "readAll": "Leer todas las opiniones",
+  "items": {
+   "fast": {
+    "text": "Servicio excelente para imprimir y hacer copias, tanto si lo envías por correo como con pendrive o en persona. El personal es muy amable y hace que la experiencia sea buena.",
+    "author": "Lluís Bertran",
+    "meta": "Hace 3 años",
+    "stars": 5
+   },
+   "help": {
+    "text": "El propietario habla inglés, lo que ayuda mucho.",
+    "author": "Jam Jahanzeb Khan Behan",
+    "meta": "Hace 7 años",
+    "stars": 4
+   },
+   "always": {
+    "text": "Un servicio profesional, con un trato amable, decidido y rápido cuando trabajas contra reloj.",
+    "author": "Oliver Watson Rythm",
+    "meta": "Hace 5 meses",
+    "stars": 5
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacto",
+  "title": "Pasa por el mostrador o llama",
+  "lead": "Si es un trabajo sencillo, lo más rápido es venir. Si quieres asegurarte de que estamos o preguntar por un acabado, llama antes.",
+  "addressLabel": "Dirección",
+  "phoneNote": "Llamada directa a la copistería.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Ficha en Google",
+  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+  "mapLoad": "Cargar el mapa",
+  "mapTitle": "Mapa con la ubicación de la copistería",
+  "ctaCall": "Llamar a la copistería",
+  "ctaDirections": "Indicaciones",
+  "whatsappCta": "Escribir por WhatsApp"
+ },
+ "footer": {
+  "tagline": "Copistería e impresión en el centro de Vilanova i la Geltrú.",
+  "navTitle": "Secciones",
+  "contactTitle": "Contacto",
+  "legalTitle": "Información",
+  "siteLink": "Ficha en Google",
+  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+ },
+ "cookies": {
+  "policy": "Cookies",
+  "accept": "Aceptar",
+  "reject": "Solo esenciales",
+  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+ },
+ "a11y": {
+  "langSwitch": "Cambio de idioma",
+  "menuToggle": "Abre el menú"
+ },
+ "offer": {
+  "kicker": "La hemos hecho a medida para tu negocio",
+  "title": "Solo tienes que decidir si la quieres.",
+  "lead": "",
+  "priceWasLabel": "Hacerla desde cero",
+  "priceWas": "800 – 1.800 € + mantenimiento",
+  "priceNowLabel": "Con nosotros",
+  "priceNow": "120 €",
+  "priceNowNote": "al año + IVA",
+  "priceEquiv": "Son 10 € al mes, todo incluido.",
+  "features": [
+   "Tu dirección, tu teléfono y tu horario, tal como son",
+   "Tus opiniones de Google, sin inventar ninguna",
+   "En catalán, castellano e inglés",
+   "Subdominio y hosting incluido",
+   "Diseñado para móvil, tableta y ordenador"
+  ],
+  "until": "En línea hasta el",
+  "days": "Quedan {n} días",
+  "cta": "Me la quedo",
+  "ctaPhone": "Llama y quédate con ella",
+  "ctaMail": "Escríbenos y quédate con ella",
+  "contact": "Habla con alguien del equipo",
+  "call": "Llámanos",
+  "close": "Cerrar",
+  "pill": "¿Qué pasa con esta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condiciones",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
