@@ -1,215 +1,214 @@
 {
- "lang": "ca",
- "locale": "ca_ES",
- "ogLocale": "ca_ES",
- "pathPrefix": "./",
- "countryName": "Espanya",
- "meta": {
-  "title": "Llar de la fotocòpia · Còpies, impressions i enquadernació a Vilanova",
-  "description": "Copisteria al Carrer de la Unió, 90, Vilanova i la Geltrú. Fotocòpies, impressions en color, plànols, enquadernació i plastificat, al moment.",
-  "ogAlt": "Llar de la fotocòpia, copisteria a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Copisteria · Vilanova i la Geltrú"
- },
- "nav": {
-  "s1": "La copisteria",
-  "s2": "Què fem",
-  "s3": "Com funciona",
-  "s4": "Acabats",
-  "s5": "Opinions",
-  "contact": "Contacte",
-  "skip": "Ves al contingut principal",
-  "label": "Navegació principal"
- },
- "hero": {
-  "eyebrow": "Carrer de la Unió, 90 · Vilanova i la Geltrú",
-  "title": "El que necessites imprès, avui",
-  "subtitle": "Fotocòpies, impressions en color, plànols i enquadernacions. Portes l'arxiu o el paper i surts amb la feina feta, sense esperar un enviament.",
-  "ctaPrimary": "Trucar a la copisteria",
-  "ctaSecondary": "Com arribar-hi",
-  "fact1": "Fotocòpies i impressió en color",
-  "fact2": "Plànols, enquadernació i plastificat",
-  "fact3": "Feines fetes al moment",
-  "viewOnGoogle": "Veure la fitxa a Google",
-  "photoAlt": "Interior de la copisteria, amb fotocopiadores i el taulell d'atenció",
-  "photoCredit": "Foto"
- },
- "about": {
-  "eyebrow": "La copisteria",
-  "title": "Una copisteria de barri que resol el dia",
-  "lead": "Llar de la fotocòpia és una copisteria al Carrer de la Unió, a tocar del centre. Treballa per a particulars, estudiants, despatxos i obres.",
-  "body1": "La feina és la de sempre i per això ha de sortir bé: un document que s'ha d'entregar demà, un plànol que ha d'anar a l'obra, un treball de classe que s'ha d'enquadernar. Aquí es fa al taulell, amb la persona que ho necessita al davant.",
-  "body2": "Els clients en valoren la rapidesa i el tracte: arribar amb un pendrive i sortir amb els exemplars, o demanar un acabament que no sabien que existia i que els estalvia una segona visita.",
-  "fact1Label": "Feines al moment",
-  "fact1Value": "Còpies i impressions",
-  "fact2Label": "Per a particulars i empreses",
-  "fact2Value": "Estudiants i despatxos",
-  "fact3Label": "Al centre de Vilanova",
-  "fact3Value": "Carrer de la Unió",
-  "fact4Label": "Acabats al local",
-  "fact4Value": "Enquadernar i plastificar"
- },
- "features": {
-  "eyebrow": "Què fem",
-  "title": "Del full solt al treball enquadernat",
-  "lead": "Aquestes són les feines que més ens demanen. Si la teva no hi és, pregunta-ho: gairebé sempre es pot fer.",
-  "items": {
-   "copies": {
-    "title": "Fotocòpies",
-    "text": "Blanc i negre i color, en el paper que triïs, amb la mida i el gramatge que demana la feina."
-   },
-   "plans": {
-    "title": "Plànols i mides grans",
-    "text": "Impressió de plànols i cartells en format gran, per a obra, botiga o presentació."
-   },
-   "binding": {
-    "title": "Enquadernació",
-    "text": "Espiral, canut i grapat: treballs de classe, memòries i documents que han de durar."
-   },
-   "laminate": {
-    "title": "Plastificat",
-    "text": "Targetes, carnets i fulls que han d'aguantar aigua, mans i el pas del temps."
-   },
-   "digital": {
-    "title": "Arxius i digitalització",
-    "text": "Passar paper a PDF o escanejar documents per enviar-los, amb la resolució que calgui."
-   },
-   "paper": {
-    "title": "Papereria",
-    "text": "Paper, sobres, carpetes i material bàsic per completar el que has vingut a fer."
-   }
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "meta": {
+    "title": "Llar de la fotocòpia · Còpies, impressions i enquadernació a Vilanova",
+    "description": "Copisteria al Carrer de la Unió, 90, Vilanova i la Geltrú. Fotocòpies, impressions en color, plànols, enquadernació i plastificat, al moment.",
+    "ogAlt": "Llar de la fotocòpia, copisteria a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Copisteria · Vilanova i la Geltrú"
+  },
+  "nav": {
+    "s1": "La copisteria",
+    "s2": "Què fem",
+    "s3": "Com funciona",
+    "s4": "Acabats",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Unió, 90 · Vilanova i la Geltrú",
+    "title": "El que necessites imprès, avui",
+    "subtitle": "Fotocòpies, impressions en color, plànols i enquadernacions. Portes l'arxiu o el paper i surts amb la feina feta, sense esperar un enviament.",
+    "ctaPrimary": "Trucar a la copisteria",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Fotocòpies i impressió en color",
+    "fact2": "Plànols, enquadernació i plastificat",
+    "fact3": "Feines fetes al moment",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de la copisteria, amb fotocopiadores i el taulell d'atenció",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La copisteria",
+    "title": "Una copisteria de barri que resol el dia",
+    "lead": "Llar de la fotocòpia és una copisteria al Carrer de la Unió, a tocar del centre. Treballa per a particulars, estudiants, despatxos i obres.",
+    "body1": "La feina és la de sempre i per això ha de sortir bé: un document que s'ha d'entregar demà, un plànol que ha d'anar a l'obra, un treball de classe que s'ha d'enquadernar. Aquí es fa al taulell, amb la persona que ho necessita al davant.",
+    "body2": "Els clients en valoren la rapidesa i el tracte: arribar amb un pendrive i sortir amb els exemplars, o demanar un acabament que no sabien que existia i que els estalvia una segona visita.",
+    "fact1Label": "Feines al moment",
+    "fact1Value": "Còpies i impressions",
+    "fact2Label": "Per a particulars i empreses",
+    "fact2Value": "Estudiants i despatxos",
+    "fact3Label": "Al centre de Vilanova",
+    "fact3Value": "Carrer de la Unió",
+    "fact4Label": "Acabats al local",
+    "fact4Value": "Enquadernar i plastificar"
+  },
+  "features": {
+    "eyebrow": "Què fem",
+    "title": "Del full solt al treball enquadernat",
+    "lead": "Aquestes són les feines que més ens demanen. Si la teva no hi és, pregunta-ho: gairebé sempre es pot fer.",
+    "items": {
+      "copies": {
+        "title": "Fotocòpies",
+        "text": "Blanc i negre i color, en el paper que triïs, amb la mida i el gramatge que demana la feina."
+      },
+      "plans": {
+        "title": "Plànols i mides grans",
+        "text": "Impressió de plànols i cartells en format gran, per a obra, botiga o presentació."
+      },
+      "binding": {
+        "title": "Enquadernació",
+        "text": "Espiral, canut i grapat: treballs de classe, memòries i documents que han de durar."
+      },
+      "laminate": {
+        "title": "Plastificat",
+        "text": "Targetes, carnets i fulls que han d'aguantar aigua, mans i el pas del temps."
+      },
+      "digital": {
+        "title": "Arxius i digitalització",
+        "text": "Passar paper a PDF o escanejar documents per enviar-los, amb la resolució que calgui."
+      },
+      "paper": {
+        "title": "Papereria",
+        "text": "Paper, sobres, carpetes i material bàsic per completar el que has vingut a fer."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com funciona",
+    "title": "Portar, imprimir, emportar-se",
+    "lead": "No cal reservar res: véns, diem què necessites i ho preparem al taulell.",
+    "note": "Si el fitxer no acaba de sortir bé, ho mirem junts abans de gastar paper: és més ràpid que refer-ho a casa.",
+    "items": {
+      "send": {
+        "title": "Porta el fitxer",
+        "text": "Pendrive, correu o el document en paper: qualsevol format serveix com a punt de partida."
+      },
+      "check": {
+        "title": "Mirem la feina",
+        "text": "Comprovem mides, marges i color abans d'imprimir, perquè el resultat sigui el que esperaves."
+      },
+      "print": {
+        "title": "Imprimim",
+        "text": "Paper, gramatge i acabat triats segons l'ús: no és el mateix un treball que un cartell."
+      },
+      "finish": {
+        "title": "Acabem",
+        "text": "Enquadernem, plastifiquem o tallem segons calgui, al mateix taulell."
+      },
+      "pickup": {
+        "title": "T'ho emportes",
+        "text": "La majoria de feines surten el mateix dia. Si és un volum gran, et diem quan passar."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Acabats i papers",
+    "title": "El detall que fa que el paper duri",
+    "text": "La diferència entre un document que s'aguanta i un que es desmunta sol és l'acabat. Treballem amb paper de diversos gramatges i amb els acabats que es fan servir cada dia en oficina, escola i obra.",
+    "note": "Si no saps quin paper o quin acabat et convé, explica per a què és i et proposem el més adequat.",
+    "chip1": "Paper 80–250 g",
+    "chip2": "Espiral i canut",
+    "chip3": "Plastificat",
+    "chip4": "Tall i plegat"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la copisteria, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "fast": {
+        "text": "Servei excel·lent per imprimir i fer còpies, tant si ho portes per correu com amb pendrive com en persona. El personal és molt amable i fa que l'experiència sigui bona.",
+        "author": "Lluís Bertran",
+        "meta": "Fa 3 anys",
+        "stars": 5
+      },
+      "help": {
+        "text": "El propietari parla anglès, cosa que ajuda molt.",
+        "author": "Jam Jahanzeb Khan Behan",
+        "meta": "Fa 7 anys",
+        "stars": 4
+      },
+      "always": {
+        "text": "Un servei professional, amb un tracte amable, decidit i ràpid quan treballes contra rellotge.",
+        "author": "Oliver Watson Rythm",
+        "meta": "Fa 5 mesos",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Passa pel taulell o truca",
+    "lead": "Si és una feina senzilla, el més ràpid és venir. Si vols assegurar-te que hi som o preguntar per un acabat, truca abans.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa a la copisteria.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació de la copisteria",
+    "ctaCall": "Trucar a la copisteria",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Copisteria i impressió al centre de Vilanova i la Geltrú.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem fet a mida per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdomini i hosting inclòs",
+      "En català, castellà i anglès",
+      "Dissenyat per a mòbil, tauleta i ordinador",
+      "Amb una selecció de les millors resenyes dels teus clients a Google"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condicions",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "La teva web per"
   }
- },
- "menu": {
-  "eyebrow": "Com funciona",
-  "title": "Portar, imprimir, emportar-se",
-  "lead": "No cal reservar res: véns, diem què necessites i ho preparem al taulell.",
-  "note": "Si el fitxer no acaba de sortir bé, ho mirem junts abans de gastar paper: és més ràpid que refer-ho a casa.",
-  "items": {
-   "send": {
-    "title": "Porta el fitxer",
-    "text": "Pendrive, correu o el document en paper: qualsevol format serveix com a punt de partida."
-   },
-   "check": {
-    "title": "Mirem la feina",
-    "text": "Comprovem mides, marges i color abans d'imprimir, perquè el resultat sigui el que esperaves."
-   },
-   "print": {
-    "title": "Imprimim",
-    "text": "Paper, gramatge i acabat triats segons l'ús: no és el mateix un treball que un cartell."
-   },
-   "finish": {
-    "title": "Acabem",
-    "text": "Enquadernem, plastifiquem o tallem segons calgui, al mateix taulell."
-   },
-   "pickup": {
-    "title": "T'ho emportes",
-    "text": "La majoria de feines surten el mateix dia. Si és un volum gran, et diem quan passar."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Acabats i papers",
-  "title": "El detall que fa que el paper duri",
-  "text": "La diferència entre un document que s'aguanta i un que es desmunta sol és l'acabat. Treballem amb paper de diversos gramatges i amb els acabats que es fan servir cada dia en oficina, escola i obra.",
-  "note": "Si no saps quin paper o quin acabat et convé, explica per a què és i et proposem el més adequat.",
-  "chip1": "Paper 80–250 g",
-  "chip2": "Espiral i canut",
-  "chip3": "Plastificat",
-  "chip4": "Tall i plegat"
- },
- "reviews": {
-  "eyebrow": "Opinions",
-  "title": "El que diuen els clients",
-  "lead": "Opinions publicades a la fitxa de Google de la copisteria, reproduïdes tal com les van escriure.",
-  "starsLabel": "{n} de 5 estrelles",
-  "reviewsWord": "opinions",
-  "onGoogle": "a Google",
-  "readAll": "Llegir totes les opinions",
-  "items": {
-   "fast": {
-    "text": "Servei excel·lent per imprimir i fer còpies, tant si ho portes per correu com amb pendrive com en persona. El personal és molt amable i fa que l'experiència sigui bona.",
-    "author": "Lluís Bertran",
-    "meta": "Fa 3 anys",
-    "stars": 5
-   },
-   "help": {
-    "text": "El propietari parla anglès, cosa que ajuda molt.",
-    "author": "Jam Jahanzeb Khan Behan",
-    "meta": "Fa 7 anys",
-    "stars": 4
-   },
-   "always": {
-    "text": "Un servei professional, amb un tracte amable, decidit i ràpid quan treballes contra rellotge.",
-    "author": "Oliver Watson Rythm",
-    "meta": "Fa 5 mesos",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacte",
-  "title": "Passa pel taulell o truca",
-  "lead": "Si és una feina senzilla, el més ràpid és venir. Si vols assegurar-te que hi som o preguntar per un acabat, truca abans.",
-  "addressLabel": "Adreça",
-  "phoneNote": "Trucada directa a la copisteria.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Fitxa a Google",
-  "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
-  "mapLoad": "Carregar el mapa",
-  "mapTitle": "Mapa amb la ubicació de la copisteria",
-  "ctaCall": "Trucar a la copisteria",
-  "ctaDirections": "Indicacions",
-  "whatsappCta": "Escriure per WhatsApp"
- },
- "footer": {
-  "tagline": "Copisteria i impressió al centre de Vilanova i la Geltrú.",
-  "navTitle": "Seccions",
-  "contactTitle": "Contacte",
-  "legalTitle": "Informació",
-  "siteLink": "Fitxa a Google",
-  "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
- },
- "cookies": {
-  "policy": "Galetes",
-  "accept": "Acceptar",
-  "reject": "Només essencials",
-  "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
- },
- "a11y": {
-  "langSwitch": "Canvi d'idioma",
-  "menuToggle": "Obre el menú"
- },
- "offer": {
-  "kicker": "L'hem fet a mida per al teu negoci",
-  "title": "Només has de decidir si la vols.",
-  "lead": "",
-  "priceWasLabel": "Fer-la des de zero",
-  "priceWas": "800 – 1.800 € + manteniment",
-  "priceNowLabel": "Amb nosaltres",
-  "priceNow": "120 €",
-  "priceNowNote": "l'any + IVA",
-  "priceEquiv": "Són 10 € al mes, tot inclòs.",
-  "features": [
-   "La teva adreça, el telèfon i el teu horari, tal com són",
-   "Les teves opinions de Google, sense inventar-ne cap",
-   "En català, castellà i anglès",
-   "Subdomini i hosting inclòs",
-   "Dissenyat per a mòbil, tauleta i ordinador"
-  ],
-  "until": "En línia fins al",
-  "days": "Queden {n} dies",
-  "cta": "Me la quedo",
-  "ctaPhone": "Truca i queda-te-la",
-  "ctaMail": "Escriu-nos i queda-te-la",
-  "contact": "Parla amb algú de l'equip",
-  "call": "Truca'ns",
-  "close": "Tanca",
-  "pill": "Què passa amb aquesta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condicions",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "La teva web per"
- }
 }
