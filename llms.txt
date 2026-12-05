@@ -48,11 +48,11 @@ No cal reservar res: véns, diem què necessites i ho preparem al taulell.
 
 ## Languages
 
-- [Català](https://llardelafotocopia.vilanovailageltru.info/) — default
-- [Español](https://llardelafotocopia.vilanovailageltru.info/es/)
-- [English](https://llardelafotocopia.vilanovailageltru.info/en/)
+- [Català](https://llar-de-la-fotocopia.vilanovailageltru.info/) — default
+- [Español](https://llar-de-la-fotocopia.vilanovailageltru.info/es/)
+- [English](https://llar-de-la-fotocopia.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://llardelafotocopia.vilanovailageltru.info
-- Sitemap: https://llardelafotocopia.vilanovailageltru.info/sitemap.xml
+- Home: https://llar-de-la-fotocopia.vilanovailageltru.info
+- Sitemap: https://llar-de-la-fotocopia.vilanovailageltru.info/sitemap.xml

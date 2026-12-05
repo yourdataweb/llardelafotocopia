@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://llardelafotocopia.vilanovailageltru.info/sitemap.xml
+Sitemap: https://llar-de-la-fotocopia.vilanovailageltru.info/sitemap.xml
